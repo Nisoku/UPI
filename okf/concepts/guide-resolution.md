@@ -4,10 +4,10 @@ title: "Resolution Pipeline"
 description: "How UPI resolves a package name to an install command"
 source: "https://nisoku.org/UPI/guide/resolution/"
 path: /guide/resolution/
-updated: 2026-09-23
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-23T16:34:29.827Z"
+  generated_at: "2026-12-06T01:06:38.035Z"
 ---
 ---
 title: "Resolution Pipeline"

@@ -9,47 +9,47 @@
   "batchCount": 1,
   "files": {
     "cli/index.md": {
-      "mtime": 1790181252677.1106,
+      "mtime": 1796519181539.4475,
       "size": 3207,
       "batches": []
     },
     "getting-started/concepts.md": {
-      "mtime": 1790181252677.1106,
+      "mtime": 1796519181539.4475,
       "size": 3268,
       "batches": []
     },
     "getting-started/installation.md": {
-      "mtime": 1790181252677.2566,
+      "mtime": 1796519181539.5396,
       "size": 2358,
       "batches": []
     },
     "getting-started/quickstart.md": {
-      "mtime": 1790181252677.2566,
+      "mtime": 1796519181539.5396,
       "size": 1643,
       "batches": []
     },
     "guide/platforms.md": {
-      "mtime": 1790181252677.2566,
+      "mtime": 1796519181539.5396,
       "size": 2413,
       "batches": []
     },
     "guide/resolution.md": {
-      "mtime": 1790181252677.4143,
+      "mtime": 1796519181539.6357,
       "size": 4284,
       "batches": []
     },
     "index.md": {
-      "mtime": 1790181252677.4143,
+      "mtime": 1796519181539.6357,
       "size": 3694,
       "batches": []
     },
     "reference/architecture.md": {
-      "mtime": 1790181252677.4143,
+      "mtime": 1796519181539.6357,
       "size": 3300,
       "batches": []
     },
     "reference/database.md": {
-      "mtime": 1790181252677.5945,
+      "mtime": 1796519181539.757,
       "size": 3207,
       "batches": []
     }

@@ -4,10 +4,10 @@ title: "Core Concepts"
 description: "How UPI works under the hood"
 source: "https://nisoku.org/UPI/getting-started/concepts/"
 path: /getting-started/concepts/
-updated: 2026-09-23
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-23T16:34:29.825Z"
+  generated_at: "2026-12-06T01:06:38.033Z"
 ---
 ---
 title: "Core Concepts"

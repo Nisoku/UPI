@@ -4,10 +4,10 @@ title: "CLI Reference"
 description: "Full reference for the UPI command-line interface"
 source: "https://nisoku.org/UPI/cli/"
 path: /cli/
-updated: 2026-09-23
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-23T16:34:29.824Z"
+  generated_at: "2026-12-06T01:06:38.032Z"
 ---
 ---
 title: "CLI Reference"

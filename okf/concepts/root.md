@@ -4,10 +4,10 @@ title: UPI
 description: "Universal Package Installer - one command to install anything, anywhere"
 source: "https://nisoku.org/UPI/"
 path: /
-updated: 2026-09-23
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-23T16:34:29.828Z"
+  generated_at: "2026-12-06T01:06:38.036Z"
 ---
 ---
 title: "UPI"

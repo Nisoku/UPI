@@ -4,10 +4,10 @@ title: "Quick Start"
 description: "Install your first package with UPI in 30 seconds"
 source: "https://nisoku.org/UPI/getting-started/quickstart/"
 path: /getting-started/quickstart/
-updated: 2026-09-23
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-23T16:34:29.826Z"
+  generated_at: "2026-12-06T01:06:38.034Z"
 ---
 ---
 title: "Quick Start"
