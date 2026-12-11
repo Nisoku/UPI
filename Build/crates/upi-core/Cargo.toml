@@ -17,7 +17,7 @@ include = [
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }
-noyalib = "0.0.14"
+noyalib = "0.0.65"
 os_info = "3"
 include_dir = "0.7"
 shlex = "2.0.1"

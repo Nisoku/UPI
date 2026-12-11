@@ -484,16 +484,17 @@ dependencies = [
 
 [[package]]
 name = "noyalib"
-version = "0.0.7"
+version = "0.0.65"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aaecb583890b00deddd413f1c9522cc3537e893cd3845dec578ed6c85de653f7"
+checksum = "eed30659ad0dfec75af515cee2927caf08038ba330d5a39ca89de64e57453a39"
 dependencies = [
+ "hashbrown 0.17.1",
  "indexmap",
  "itoa",
  "memchr",
  "rustc-hash",
  "ryu",
- "serde",
+ "serde_core",
  "serde_ignored",
  "smallvec",
 ]
@@ -932,6 +933,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596"
 
 [[package]]
+name = "strsim"
+version = "0.11.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
+
+[[package]]
 name = "subtle"
 version = "2.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1009,7 +1016,7 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 
 [[package]]
 name = "upi-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dirs",
  "include_dir",
@@ -1021,6 +1028,7 @@ dependencies = [
  "serde",
  "serde_json",
  "shlex",
+ "strsim",
 ]
 
 [[package]]
@@ -1036,7 +1044,7 @@ dependencies = [
 
 [[package]]
 name = "upi-net"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "log",
  "serde",
